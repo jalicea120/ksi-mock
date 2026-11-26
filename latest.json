@@ -1,17 +1,17 @@
 {
   "info": {
     "sdr_version": "ksi-sdr/0.1",
-    "run_id": "20261125T211849Z-70232b17",
-    "generated": "2026-11-25T21:18:49.426209+00:00",
+    "run_id": "20261126T210513Z-4e65bec3",
+    "generated": "2026-11-26T21:05:13.848647+00:00",
     "rules_version": "2026.07.06.01",
     "subscription": "00000000-0000-0000-0000-7ab32c7873e8",
     "totals": {
       "total": 46,
       "automated_total": 31,
-      "verified": 18,
-      "pass": 19,
+      "verified": 19,
+      "pass": 20,
       "fail": 0,
-      "pending": 27,
+      "pending": 26,
       "attestable_total": 15,
       "attested": 0
     }
@@ -28,19 +28,19 @@
       "pass_criteria": "Real-time inventory of all information resources generated on demand from authoritative sources.",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-piy-giv.kql",
-      "collected_at": "2026-11-25T21:16:38.381545+00:00",
+      "collected_at": "2026-11-26T21:05:01.333441+00:00",
       "row_count": 15,
       "evidence": [
-        {
-          "type": "microsoft.network/privateendpoints",
-          "resource_count": 2
-        },
         {
           "type": "microsoft.network/networkinterfaces",
           "resource_count": 2
         },
         {
           "type": "microsoft.network/privatednszones/virtualnetworklinks",
+          "resource_count": 2
+        },
+        {
+          "type": "microsoft.network/privateendpoints",
           "resource_count": 2
         },
         {
@@ -73,7 +73,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-piy-res.md",
-        "collected_at": "2026-11-25T21:18:49.408565+00:00"
+        "collected_at": "2026-11-26T21:05:13.834593+00:00"
       }
     },
     {
@@ -98,7 +98,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-piy-ris.md",
-        "collected_at": "2026-11-25T21:18:49.409442+00:00"
+        "collected_at": "2026-11-26T21:05:13.835259+00:00"
       }
     },
     {
@@ -112,7 +112,7 @@
       "pass_criteria": "Security/privacy built into the SDLC, aligned to CISA Secure by Design; persistently reviewed.",
       "tool": "github",
       "query_ref": "collectors/github/ksi-piy-rsd.json",
-      "collected_at": "2026-11-25T21:16:46.446492+00:00",
+      "collected_at": "2026-11-26T21:05:10.180175+00:00",
       "row_count": 20,
       "evidence": [
         {
@@ -156,7 +156,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-piy-rsd.md",
-        "collected_at": "2026-11-25T21:18:49.410347+00:00"
+        "collected_at": "2026-11-26T21:05:13.835922+00:00"
       }
     },
     {
@@ -181,7 +181,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-piy-rvd.md",
-        "collected_at": "2026-11-25T21:18:49.411530+00:00"
+        "collected_at": "2026-11-26T21:05:13.836852+00:00"
       }
     },
     {
@@ -195,7 +195,7 @@
       "pass_criteria": "Least-privilege custom roles and allowed-resource-type policies enforced; privileges explicitly scoped.",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-cna-dfp.kql",
-      "collected_at": "2026-11-25T21:16:36.637412+00:00",
+      "collected_at": "2026-11-26T21:04:59.132827+00:00",
       "row_count": 2,
       "evidence": [
         {
@@ -225,7 +225,7 @@
       "pass_criteria": "Automated assessment + enforcement of intended state; drift auto-remediated (Class C required; Class B optional).",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-cna-eis.kql",
-      "collected_at": "2026-11-25T21:16:36.872726+00:00",
+      "collected_at": "2026-11-26T21:04:59.503207+00:00",
       "row_count": 2,
       "evidence": [
         {
@@ -253,7 +253,7 @@
       "pass_criteria": "Vendor/CIS benchmark initiative assigned; high compliance against provider best practices for third-party resources.",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-cna-ibp.kql",
-      "collected_at": "2026-11-25T21:16:37.144396+00:00",
+      "collected_at": "2026-11-26T21:04:59.943539+00:00",
       "row_count": 27,
       "evidence": [
         {
@@ -291,7 +291,7 @@
       "pass_criteria": "No unnecessary public exposure; segmentation limits lateral movement.",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-cna-mat.kql",
-      "collected_at": "2026-11-25T21:16:37.247248+00:00",
+      "collected_at": "2026-11-26T21:05:00.152150+00:00",
       "row_count": 0,
       "evidence": [],
       "error": null,
@@ -325,7 +325,7 @@
       "pass_criteria": "Default-deny with explicit allow rules for inbound and outbound traffic.",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-cna-rnt.kql",
-      "collected_at": "2026-11-25T21:16:37.409532+00:00",
+      "collected_at": "2026-11-26T21:05:00.316246+00:00",
       "row_count": 1,
       "evidence": [
         {
@@ -366,7 +366,7 @@
       "pass_criteria": "Logical segmentation and enforced routing implement traffic-flow controls.",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-cna-uln.kql",
-      "collected_at": "2026-11-25T21:16:37.574238+00:00",
+      "collected_at": "2026-11-26T21:05:00.515362+00:00",
       "row_count": 1,
       "evidence": [
         {
@@ -409,7 +409,7 @@
       "pass_criteria": "Secrets/keys/certs managed in Key Vault with automated rotation; no hardcoded secrets.",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-svc-asm.kql",
-      "collected_at": "2026-11-25T21:16:38.644379+00:00",
+      "collected_at": "2026-11-26T21:05:01.593141+00:00",
       "row_count": 1,
       "evidence": [
         {
@@ -434,7 +434,7 @@
       "pass_criteria": "Security persistently evaluated for improvements and those improvements persistently made.",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-svc-eis.kql",
-      "collected_at": "2026-11-25T21:16:38.798991+00:00",
+      "collected_at": "2026-11-26T21:05:01.726558+00:00",
       "row_count": 1,
       "evidence": [
         {
@@ -469,7 +469,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-svc-prr.md",
-        "collected_at": "2026-11-25T21:18:49.415320+00:00"
+        "collected_at": "2026-11-26T21:05:13.839713+00:00"
       }
     },
     {
@@ -494,7 +494,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-svc-rud.md",
-        "collected_at": "2026-11-25T21:18:49.416346+00:00"
+        "collected_at": "2026-11-26T21:05:13.840487+00:00"
       }
     },
     {
@@ -508,7 +508,7 @@
       "pass_criteria": "Information encrypted at rest and TLS 1.2+ in transit everywhere.",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-svc-sin.kql",
-      "collected_at": "2026-11-25T21:16:38.901808+00:00",
+      "collected_at": "2026-11-26T21:05:01.859642+00:00",
       "row_count": 1,
       "evidence": [
         {
@@ -534,7 +534,7 @@
       "pass_criteria": "Authenticity and integrity of machine-to-machine comms validated via automation (Class C required; Class B optional).",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-svc-vcm.kql",
-      "collected_at": "2026-11-25T21:16:39.008940+00:00",
+      "collected_at": "2026-11-26T21:05:01.991636+00:00",
       "row_count": 2,
       "evidence": [
         {
@@ -581,10 +581,10 @@
       "pass_criteria": "Automated joiner/mover/leaver provisioning and de-provisioning; recurring access reviews.",
       "tool": "graph",
       "query_ref": "collectors/graph/ksi-iam-aam.json",
-      "collected_at": "2026-11-25T21:16:39.222972+00:00",
+      "collected_at": "2026-11-26T21:05:02.189267+00:00",
       "row_count": 0,
       "evidence": null,
-      "error": "HTTP 403: {\"error\":{\"code\":\"\",\"message\":\"Attempted to perform an unauthorized operation.\",\"innerError\":{\"date\":\"2026-11-25T21:16:41\",\"request-id\":\"00000000-0000-0000-0000-c8df7570a07f\",\"client-request-id\":\"d1ad",
+      "error": "HTTP 403: {\"error\":{\"code\":\"\",\"message\":\"Attempted to perform an unauthorized operation.\",\"innerError\":{\"date\":\"2026-11-26T21:05:04\",\"request-id\":\"00000000-0000-0000-0000-2c02a8630c76\",\"client-request-id\":\"a3bd",
       "attestation": null
     },
     {
@@ -598,10 +598,10 @@
       "pass_criteria": "Passwordless methods in use where feasible; otherwise strong passwords + phishing-resistant MFA enforced by CA.",
       "tool": "graph",
       "query_ref": "collectors/graph/ksi-iam-apm.json",
-      "collected_at": "2026-11-25T21:16:41.047556+00:00",
+      "collected_at": "2026-11-26T21:05:04.099863+00:00",
       "row_count": 0,
       "evidence": null,
-      "error": "HTTP 403: {\"error\":{\"code\":\"AccessDenied\",\"message\":\"You cannot perform the requested operation, required scopes are missing in the token.\",\"innerError\":{\"date\":\"2026-11-25T21:16:41\",\"request-id\":\"5cff51f7-4b86",
+      "error": "HTTP 403: {\"error\":{\"code\":\"AccessDenied\",\"message\":\"You cannot perform the requested operation, required scopes are missing in the token.\",\"innerError\":{\"date\":\"2026-11-26T21:05:04\",\"request-id\":\"4c3c16e8-c9c5",
       "attestation": null
     },
     {
@@ -615,19 +615,19 @@
       "pass_criteria": "Access scoped to need; least privilege persistently reviewed.",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-iam-elp.kql",
-      "collected_at": "2026-11-25T21:16:37.936047+00:00",
+      "collected_at": "2026-11-26T21:05:00.745015+00:00",
       "row_count": 2,
       "evidence": [
         {
           "principal_id": "00000000-0000-0000-0000-7266b408b875",
           "principal_type": "ServicePrincipal",
-          "role_definition_id": "/providers/Microsoft.Authorization/RoleDefinitions/00000000-0000-0000-0000-baf8f3810751",
+          "role_definition_id": "/providers/Microsoft.Authorization/RoleDefinitions/00000000-0000-0000-0000-fe1e07b465de",
           "scope": "/subscriptions/00000000-0000-0000-0000-7ab32c7873e8/resourceGroups/ksi-mock-rg"
         },
         {
           "principal_id": "00000000-0000-0000-0000-7266b408b875",
           "principal_type": "ServicePrincipal",
-          "role_definition_id": "/providers/Microsoft.Authorization/RoleDefinitions/00000000-0000-0000-0000-fe1e07b465de",
+          "role_definition_id": "/providers/Microsoft.Authorization/RoleDefinitions/00000000-0000-0000-0000-baf8f3810751",
           "scope": "/subscriptions/00000000-0000-0000-0000-7ab32c7873e8/resourceGroups/ksi-mock-rg"
         }
       ],
@@ -645,7 +645,7 @@
       "pass_criteria": "Privileged roles are PIM-eligible (not permanent); activation gated by approval + MFA; applies to user and non-user.",
       "tool": "arm",
       "query_ref": "collectors/graph/ksi-iam-jit.json",
-      "collected_at": "2026-11-25T21:16:41.675599+00:00",
+      "collected_at": "2026-11-26T21:05:04.740941+00:00",
       "row_count": 1,
       "evidence": [
         {
@@ -697,7 +697,7 @@
       "pass_criteria": "Non-user auth uses managed identities / federation; no stale long-lived service-principal secrets.",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-iam-snu.kql",
-      "collected_at": "2026-11-25T21:16:38.035185+00:00",
+      "collected_at": "2026-11-26T21:05:00.977511+00:00",
       "row_count": 1,
       "evidence": [
         {
@@ -721,10 +721,10 @@
       "pass_criteria": "Risk-based policies disable/secure privileged accounts automatically on suspicious activity.",
       "tool": "graph",
       "query_ref": "collectors/graph/ksi-iam-sus.json",
-      "collected_at": "2026-11-25T21:16:43.448066+00:00",
+      "collected_at": "2026-11-26T21:05:07.064818+00:00",
       "row_count": 0,
       "evidence": null,
-      "error": "HTTP 403: {\"error\":{\"code\":\"AccessDenied\",\"message\":\"You cannot perform the requested operation, required scopes are missing in the token.\",\"innerError\":{\"date\":\"2026-11-25T21:16:43\",\"request-id\":\"b2b57c98-7e50",
+      "error": "HTTP 403: {\"error\":{\"code\":\"AccessDenied\",\"message\":\"You cannot perform the requested operation, required scopes are missing in the token.\",\"innerError\":{\"date\":\"2026-11-26T21:05:07\",\"request-id\":\"0d161e9a-b464",
       "attestation": null
     },
     {
@@ -789,7 +789,7 @@
       "pass_criteria": "SIEM in use with centralized, tamper-resistant logging; persistently reviewed.",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-mla-osm.kql",
-      "collected_at": "2026-11-25T21:16:38.210349+00:00",
+      "collected_at": "2026-11-26T21:05:01.127174+00:00",
       "row_count": 1,
       "evidence": [
         {
@@ -825,7 +825,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-mla-rvl.md",
-        "collected_at": "2026-11-25T21:18:49.407496+00:00"
+        "collected_at": "2026-11-26T21:05:13.833788+00:00"
       }
     },
     {
@@ -833,16 +833,41 @@
       "name": "Logging Changes",
       "family": "KSI-CMT",
       "mode": "Auto",
-      "result": null,
-      "status": "pending",
+      "result": true,
+      "status": "pass",
       "review_required": false,
       "pass_criteria": "Activity logging enabled and shipped to Log Analytics for all in-scope resources; changes monitored/alerted.",
       "tool": "sentinel",
       "query_ref": "collectors/sentinel/ksi-cmt-lmc.kql",
-      "collected_at": "2026-11-25T21:16:47.882094+00:00",
-      "row_count": 0,
-      "evidence": null,
-      "error": "HTTPSConnectionPool(host='api.loganalytics.us', port=443): Read timed out. (read timeout=120)",
+      "collected_at": "2026-11-26T21:05:11.662849+00:00",
+      "row_count": 4,
+      "evidence": [
+        {
+          "ResourceProvider": "MICROSOFT.RECOVERYSERVICES",
+          "Category": "AzureBackupReport",
+          "events": 914,
+          "last_event": "2026-11-26T19:46:11.089857Z"
+        },
+        {
+          "ResourceProvider": "MICROSOFT.RECOVERYSERVICES",
+          "Category": "AddonAzureBackupPolicy",
+          "events": 456,
+          "last_event": "2026-11-26T19:46:11.089857Z"
+        },
+        {
+          "ResourceProvider": "MICROSOFT.KEYVAULT",
+          "Category": "AuditEvent",
+          "events": 81,
+          "last_event": "2026-11-26T14:32:36.054003Z"
+        },
+        {
+          "ResourceProvider": "MICROSOFT.RECOVERYSERVICES",
+          "Category": "CoreAzureBackup",
+          "events": 58,
+          "last_event": "2026-11-26T09:46:25.2287432Z"
+        }
+      ],
+      "error": null,
       "attestation": null
     },
     {
@@ -856,7 +881,7 @@
       "pass_criteria": "Changes traceable to version-controlled redeployments; minimal out-of-band manual modification.",
       "tool": "github",
       "query_ref": "collectors/github/ksi-cmt-rmv.json",
-      "collected_at": "2026-11-25T21:16:44.243291+00:00",
+      "collected_at": "2026-11-26T21:05:07.853256+00:00",
       "row_count": 30,
       "evidence": [
         {
@@ -921,7 +946,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-cmt-rvp.md",
-        "collected_at": "2026-11-25T21:18:49.403168+00:00"
+        "collected_at": "2026-11-26T21:05:13.830578+00:00"
       }
     },
     {
@@ -935,17 +960,26 @@
       "pass_criteria": "Every deployment passes automated tests and policy checks before promotion.",
       "tool": "github",
       "query_ref": "collectors/github/ksi-cmt-vtd.json",
-      "collected_at": "2026-11-25T21:16:45.439957+00:00",
+      "collected_at": "2026-11-26T21:05:09.078250+00:00",
       "row_count": 50,
       "evidence": [
         {
           "branch": "main",
           "conclusion": null,
-          "created_at": "2026-11-25T21:15:56Z",
+          "created_at": "2026-11-26T21:04:24Z",
           "event": "schedule",
           "name": "assertions",
           "path": ".github/workflows/assertions.yml",
           "status": "in_progress"
+        },
+        {
+          "branch": "main",
+          "conclusion": "success",
+          "created_at": "2026-11-25T21:15:56Z",
+          "event": "schedule",
+          "name": "assertions",
+          "path": ".github/workflows/assertions.yml",
+          "status": "completed"
         },
         {
           "branch": "main",
@@ -960,15 +994,6 @@
           "branch": "main",
           "conclusion": "success",
           "created_at": "2026-11-23T23:32:07Z",
-          "event": "schedule",
-          "name": "assertions",
-          "path": ".github/workflows/assertions.yml",
-          "status": "completed"
-        },
-        {
-          "branch": "main",
-          "conclusion": "success",
-          "created_at": "2026-11-22T19:10:44Z",
           "event": "schedule",
           "name": "assertions",
           "path": ".github/workflows/assertions.yml",
@@ -989,7 +1014,7 @@
       "pass_criteria": "Backups aligned to defined recovery objectives; protection coverage persistently reviewed.",
       "tool": "arg",
       "query_ref": "collectors/arg/ksi-rpl-abo.kql",
-      "collected_at": "2026-11-25T21:16:38.527448+00:00",
+      "collected_at": "2026-11-26T21:05:01.462968+00:00",
       "row_count": 4,
       "evidence": [
         {
@@ -1046,7 +1071,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-rpl-arp.md",
-        "collected_at": "2026-11-25T21:18:49.412401+00:00"
+        "collected_at": "2026-11-26T21:05:13.837513+00:00"
       }
     },
     {
@@ -1071,7 +1096,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-rpl-rro.md",
-        "collected_at": "2026-11-25T21:18:49.413416+00:00"
+        "collected_at": "2026-11-26T21:05:13.838282+00:00"
       }
     },
     {
@@ -1113,7 +1138,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-scr-mit.md",
-        "collected_at": "2026-11-25T21:18:49.414290+00:00"
+        "collected_at": "2026-11-26T21:05:13.838940+00:00"
       }
     },
     {
@@ -1127,7 +1152,7 @@
       "pass_criteria": "Third-party software automatically monitored for upstream vulnerabilities with alerting.",
       "tool": "github",
       "query_ref": "collectors/github/ksi-scr-mon.json",
-      "collected_at": "2026-11-25T21:16:46.738310+00:00",
+      "collected_at": "2026-11-26T21:05:10.536382+00:00",
       "row_count": 0,
       "evidence": null,
       "error": "gh: Resource not accessible by integration (HTTP 403)",
@@ -1155,7 +1180,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-inr-aar.md",
-        "collected_at": "2026-11-25T21:18:49.404315+00:00"
+        "collected_at": "2026-11-26T21:05:13.831456+00:00"
       }
     },
     {
@@ -1180,7 +1205,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-inr-rir.md",
-        "collected_at": "2026-11-25T21:18:49.405396+00:00"
+        "collected_at": "2026-11-26T21:05:13.832281+00:00"
       }
     },
     {
@@ -1194,7 +1219,7 @@
       "pass_criteria": "Past incidents persistently reviewed for previously unidentified patterns/vulnerabilities.",
       "tool": "sentinel",
       "query_ref": "collectors/sentinel/ksi-inr-rpi.kql",
-      "collected_at": "2026-11-25T21:18:48.784715+00:00",
+      "collected_at": "2026-11-26T21:05:13.286665+00:00",
       "row_count": 0,
       "evidence": [],
       "error": null,
@@ -1205,7 +1230,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-inr-rpi.md",
-        "collected_at": "2026-11-25T21:18:49.406358+00:00"
+        "collected_at": "2026-11-26T21:05:13.832965+00:00"
       }
     },
     {
@@ -1230,7 +1255,7 @@
         "review_cadence": "annual",
         "next_review_due": null,
         "doc": "docs/manual/ksi-ced-rat.md",
-        "collected_at": "2026-11-25T21:18:49.401973+00:00"
+        "collected_at": "2026-11-26T21:05:13.829550+00:00"
       }
     }
   ]
